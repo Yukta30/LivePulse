@@ -2,7 +2,7 @@
 
 **Tech**: Scala, Apache Spark (Structured Streaming + Delta Lake), Airflow, Pandas, SQL
 
-A compact demo by Yukta Vajpayee to showcase a Spark + Delta Lake streaming pipeline that tracks device online/offline status in real time. It focuses on a clean, reviewable structure suitable for GitHub — lightweight but realistic enough to demonstrate core ideas (structured streaming, transactionally-consistent data lake, and orchestration with Airflow).
+A compact demo to showcase a Spark + Delta Lake streaming pipeline that tracks device online/offline status in real time. It focuses on a clean, reviewable structure suitable for GitHub — lightweight but realistic enough to demonstrate core ideas (structured streaming, transactionally-consistent data lake, and orchestration with Airflow).
 
 ## Features
 - Spark Structured Streaming consuming device events from Kafka.
